@@ -1,3 +1,8 @@
+﻿---
+title: Student Email Assistant Prototype
+sdk: docker
+app_port: 5000
+---
 # Student Email Assistant Prototype
 
 DTS114TC CW-Software-Component generated application.
@@ -91,17 +96,17 @@ Workflow file:
 
 ```text
 .
-├── app.py
-├── data/
-├── services/
-├── static/
-├── templates/
-├── tests/
-├── Dockerfile
-├── .dockerignore
-├── pytest.ini
-├── requirements.txt
-└── README.md
+鈹溾攢鈹€ app.py
+鈹溾攢鈹€ data/
+鈹溾攢鈹€ services/
+鈹溾攢鈹€ static/
+鈹溾攢鈹€ templates/
+鈹溾攢鈹€ tests/
+鈹溾攢鈹€ Dockerfile
+鈹溾攢鈹€ .dockerignore
+鈹溾攢鈹€ pytest.ini
+鈹溾攢鈹€ requirements.txt
+鈹斺攢鈹€ README.md
 ```
 
 ## Development Methodology
@@ -119,3 +124,4 @@ development process:
 Generation is not treated as validation. Testing, traceability, version
 control, CI/CD, and deployment checks are used to make AI-generated artefacts
 reliable.
+
