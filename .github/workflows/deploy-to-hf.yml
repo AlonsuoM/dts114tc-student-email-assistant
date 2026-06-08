@@ -1,0 +1,29 @@
+﻿name: Deploy to Hugging Face Space
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types:
+      - completed
+    branches:
+      - main
+
+jobs:
+  sync-to-hub:
+    name: Sync validated app to Hugging Face
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out tested commit
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+
+      - name: Sync repository to Hugging Face Space
+        uses: huggingface/hub-sync@v0.1.0
+        with:
+          github_repo_id: ${{ github.repository }}
+          huggingface_repo_id: AlonsuoMiao/dts114tc-student-email-assistant
+          hf_token: ${{ secrets.HF_TOKEN }}
+          space_sdk: docker
