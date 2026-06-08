@@ -1,0 +1,72 @@
+[
+  {
+    "id": "EV01",
+    "title": "Academic Writing Workshop",
+    "datetime": "2026-06-18T16:00:00",
+    "location": "Learning Hub Room 2",
+    "tags": [
+      "assessment",
+      "coursework",
+      "writing",
+      "deadline",
+      "study"
+    ],
+    "description": "A simulated academic-support workshop focused on planning and reviewing coursework submissions."
+  },
+  {
+    "id": "EV02",
+    "title": "Internship Preparation Session",
+    "datetime": "2026-06-20T14:00:00",
+    "location": "Careers Studio",
+    "tags": [
+      "career",
+      "internship",
+      "cv",
+      "interview",
+      "placement"
+    ],
+    "description": "A simulated careers session covering internship searches, CV preparation, and interview planning."
+  },
+  {
+    "id": "EV03",
+    "title": "AI Innovation Talk",
+    "datetime": "2026-06-22T18:00:00",
+    "location": "Technology Centre Auditorium",
+    "tags": [
+      "ai",
+      "technology",
+      "innovation",
+      "coding",
+      "software"
+    ],
+    "description": "A simulated campus talk about practical AI applications and software innovation."
+  },
+  {
+    "id": "EV04",
+    "title": "Stress Management Workshop",
+    "datetime": "2026-06-24T15:00:00",
+    "location": "Wellbeing Centre Room 1",
+    "tags": [
+      "wellbeing",
+      "stress",
+      "mindfulness",
+      "balance",
+      "study"
+    ],
+    "description": "A simulated wellbeing workshop offering practical methods for managing study-related stress."
+  },
+  {
+    "id": "EV05",
+    "title": "Campus Music Night",
+    "datetime": "2026-06-26T19:00:00",
+    "location": "Student Centre Hall",
+    "tags": [
+      "music",
+      "social",
+      "society",
+      "campus",
+      "performance"
+    ],
+    "description": "A simulated student social event featuring music and campus society performances."
+  }
+]

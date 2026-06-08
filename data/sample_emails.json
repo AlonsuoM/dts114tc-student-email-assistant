@@ -1,0 +1,72 @@
+[
+  {
+    "id": "E01",
+    "category": "course_notification",
+    "purpose": "Test coursework deadline extraction and academic-support event recommendation.",
+    "email_text": "Subject: Coursework submission reminder\n\nPlease submit the coursework by Friday 19 June at 17:00. Complete the final writing checklist before uploading the document to the module portal. This deadline applies to all students enrolled on the module.",
+    "expected_action_types": [
+      "submission_deadline"
+    ],
+    "expected_event_ids": [
+      "EV01"
+    ]
+  },
+  {
+    "id": "E02",
+    "category": "course_notification",
+    "purpose": "Test tutorial room-change extraction without an event recommendation.",
+    "email_text": "Subject: Tutorial room change\n\nThe Tuesday tutorial at 14:00 has moved to Room TC-302 instead of Room TC-201. Please attend the session in the updated room.",
+    "expected_action_types": [
+      "room_change"
+    ],
+    "expected_event_ids": []
+  },
+  {
+    "id": "E03",
+    "category": "campus_event",
+    "purpose": "Test career-related event recommendation.",
+    "email_text": "Subject: Internship preparation opportunity\n\nStudents interested in internships, placements, CV writing, and interview preparation may register for an upcoming career development session.",
+    "expected_action_types": [
+      "registration"
+    ],
+    "expected_event_ids": [
+      "EV02"
+    ]
+  },
+  {
+    "id": "E04",
+    "category": "campus_event",
+    "purpose": "Test technology-related event recommendation.",
+    "email_text": "Subject: Technology event notice\n\nA campus talk will explore AI, coding, software development, and practical technology innovation. Students may register to attend the session.",
+    "expected_action_types": [
+      "registration"
+    ],
+    "expected_event_ids": [
+      "EV03"
+    ]
+  },
+  {
+    "id": "E05",
+    "category": "campus_event",
+    "purpose": "Test wellbeing-related event recommendation.",
+    "email_text": "Subject: Wellbeing support activity\n\nStudents managing study stress may attend a wellbeing workshop focused on mindfulness and maintaining balance during a busy assessment period.",
+    "expected_action_types": [
+      "attendance"
+    ],
+    "expected_event_ids": [
+      "EV04"
+    ]
+  },
+  {
+    "id": "E06",
+    "category": "campus_event",
+    "purpose": "Test social-activity recommendation.",
+    "email_text": "Subject: Student society social activity\n\nStudents are invited to a campus music and performance night organised as a social society activity. Please register if you plan to attend.",
+    "expected_action_types": [
+      "registration"
+    ],
+    "expected_event_ids": [
+      "EV05"
+    ]
+  }
+]

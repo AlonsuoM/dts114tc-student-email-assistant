@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Generated prototype for analysing anonymised or simulated university-style emails."
+    >
+    <title>Student Email Assistant Prototype</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='styles.css') }}"
+    >
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Student Email Assistant home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>Student Email Assistant</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#analyse">Analyse</a>
+          <a href="#reply">Reply draft</a>
+          <a href="#safety">Safety</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Generated Flask coursework prototype</p>
+
+            <h1>
+              Review university-style emails with greater clarity.
+            </h1>
+
+            <p class="hero-summary">
+              Paste one anonymised or simulated email. The prototype
+              produces a concise summary, extracts action items, recommends
+              relevant sample campus events, and prepares an editable reply
+              draft for manual review.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button primary-button" href="#analyse">
+                Analyse a simulated email
+              </a>
+
+              <a class="button secondary-button" href="#safety">
+                Review safety boundaries
+              </a>
+            </div>
+
+            <ul class="hero-points" aria-label="Prototype principles">
+              <li>Deterministic rule-based runtime</li>
+              <li>Local five-event sample catalogue</li>
+              <li>Draft-only replies with human review</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual-card">
+            <img
+              class="hero-visual"
+              src="{{ url_for('static', filename='generated_email_assistant_visual.png') }}"
+              alt="Automatically generated illustration of a student reviewing an email with checklist, calendar, and editing icons"
+            >
+
+            <p class="generated-image-label">
+              Automatically generated website visual
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="safety"
+        class="container safety-banner"
+        aria-labelledby="safety-title"
+      >
+        <div class="safety-icon" aria-hidden="true">✓</div>
+
+        <div>
+          <h2 id="safety-title">Prototype safety boundary</h2>
+
+          <p>
+            Use anonymised or simulated university-style emails only.
+            No mailbox login is required. Nothing is sent automatically.
+            Reply drafts must be reviewed, edited, copied, and used
+            manually outside this prototype.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="analyse"
+        class="container workspace-section"
+        aria-labelledby="analyse-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">Step 1</p>
+          <h2 id="analyse-title">Analyse one pasted email</h2>
+          <p>
+            Choose a simulated example or paste your own anonymised text.
+            One email is processed per request.
+          </p>
+        </div>
+
+        <div class="demo-grid" aria-label="Simulated demo inputs">
+          <button
+            class="demo-card"
+            type="button"
+            data-demo-id="deadline"
+          >
+            <span class="demo-card-label">Simulated example</span>
+            <strong>Coursework deadline</strong>
+            <span>Deadline and academic-support recommendation</span>
+          </button>
+
+          <button
+            class="demo-card"
+            type="button"
+            data-demo-id="room"
+          >
+            <span class="demo-card-label">Simulated example</span>
+            <strong>Tutorial room change</strong>
+            <span>Updated time and teaching-room extraction</span>
+          </button>
+
+          <button
+            class="demo-card"
+            type="button"
+            data-demo-id="career"
+          >
+            <span class="demo-card-label">Simulated example</span>
+            <strong>Internship preparation</strong>
+            <span>Career-related event recommendation</span>
+          </button>
+        </div>
+
+        <form id="analysis-form" class="input-card">
+          <label for="email-text">
+            Anonymised or simulated email text
+          </label>
+
+          <textarea
+            id="email-text"
+            name="email_text"
+            maxlength="5000"
+            rows="10"
+            placeholder="Paste one anonymised or simulated university-style email here."
+            required
+          ></textarea>
+
+          <div class="form-footer">
+            <p class="character-count">
+              <span id="email-character-count">0</span>
+              / 5000 characters
+            </p>
+
+            <button
+              id="analyse-button"
+              class="button primary-button"
+              type="submit"
+            >
+              Analyse email
+            </button>
+          </div>
+
+          <p
+            id="analysis-status"
+            class="status-message"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+
+      <section
+        class="container results-section"
+        aria-labelledby="results-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">Step 2</p>
+          <h2 id="results-title">Review analysis results</h2>
+          <p>
+            Results remain transparent: action items include evidence
+            snippets, while event suggestions include match reasons.
+          </p>
+        </div>
+
+        <div class="results-grid">
+          <article class="result-card">
+            <div class="result-card-heading">
+              <span class="card-icon" aria-hidden="true">≡</span>
+              <h3>Concise summary</h3>
+            </div>
+
+            <ul id="summary-list" class="content-list empty-state">
+              <li>Analyse a simulated email to view a summary.</li>
+            </ul>
+          </article>
+
+          <article class="result-card">
+            <div class="result-card-heading">
+              <span class="card-icon" aria-hidden="true">✓</span>
+              <h3>Action items</h3>
+            </div>
+
+            <div id="action-items" class="stacked-content empty-state">
+              <p>No action items displayed yet.</p>
+            </div>
+          </article>
+
+          <article class="result-card full-width-card">
+            <div class="result-card-heading">
+              <span class="card-icon" aria-hidden="true">☆</span>
+              <h3>Relevant sample campus events</h3>
+            </div>
+
+            <div
+              id="event-recommendations"
+              class="event-grid empty-state"
+            >
+              <p>No event recommendations displayed yet.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="reply"
+        class="container reply-section"
+        aria-labelledby="reply-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">Step 3</p>
+          <h2 id="reply-title">Prepare an editable reply draft</h2>
+          <p>
+            Enter a concise reply purpose. The prototype generates editable
+            text only. It does not send emails.
+          </p>
+        </div>
+
+        <div class="reply-grid">
+          <form id="reply-form" class="input-card">
+            <label for="reply-intent">
+              Reply purpose
+            </label>
+
+            <textarea
+              id="reply-intent"
+              name="reply_intent"
+              maxlength="500"
+              rows="5"
+              placeholder="For example: Ask whether another tutorial time is available."
+              required
+            ></textarea>
+
+            <div class="form-footer">
+              <p class="character-count">
+                <span id="reply-character-count">0</span>
+                / 500 characters
+              </p>
+
+              <button
+                id="generate-reply-button"
+                class="button primary-button"
+                type="submit"
+              >
+                Generate reply draft
+              </button>
+            </div>
+
+            <p
+              id="reply-status"
+              class="status-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+
+          <div class="draft-card">
+            <label for="draft-reply">
+              Editable reply draft
+            </label>
+
+            <textarea
+              id="draft-reply"
+              rows="13"
+              placeholder="Generate a reply draft, then review and edit it manually."
+            ></textarea>
+
+            <p class="draft-reminder">
+              Manual review required before any external use.
+            </p>
+          </div>
+        </div>
+
+        <article class="review-card">
+          <div class="result-card-heading">
+            <span class="card-icon" aria-hidden="true">✓</span>
+            <h3>Human-review checklist</h3>
+          </div>
+
+          <ul id="review-checklist" class="content-list empty-state">
+            <li>Generate a reply draft to display the review checklist.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Student Email Assistant Prototype</strong>
+          <p>
+            A generated coursework application using deterministic
+            rule-based runtime logic.
+          </p>
+        </div>
+
+        <p>
+          No mailbox login · No automatic sending · Manual review required
+        </p>
+      </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
