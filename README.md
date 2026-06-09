@@ -1,3 +1,13 @@
+---
+title: DTS114TC Student Email Assistant
+emoji: 📧
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 5000
+pinned: false
+---
+
 # Student Email Assistant Prototype
 
 DTS114TC CW-Software-Component generated application.
