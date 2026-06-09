@@ -139,6 +139,7 @@ def test_dashboard_route_serves_html(client):
     assert "Student Email Assistant Prototype" in html
     assert 'id="analysis-form"' in html
     assert 'id="reply-form"' in html
+    assert response.headers["Cache-Control"] == "no-store"
 
 
 def test_dashboard_contains_safety_notice(client):

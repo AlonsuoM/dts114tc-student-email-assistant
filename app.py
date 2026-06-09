@@ -12,6 +12,12 @@ from services.reply_service import generate_reply
 
 app = Flask(__name__)
 
+@app.after_request
+def add_no_store_header(response):
+    """Prevent browsers from caching pasted-email responses."""
+    response.headers["Cache-Control"] = "no-store"
+    return response
+
 
 def _error_response(message: str):
     """Return the documented HTTP 400 JSON structure."""

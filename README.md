@@ -1,8 +1,3 @@
-﻿---
-title: Student Email Assistant Prototype
-sdk: docker
-app_port: 5000
----
 # Student Email Assistant Prototype
 
 DTS114TC CW-Software-Component generated application.
@@ -23,6 +18,7 @@ This prototype is intentionally scope-controlled.
 - It does not connect to a real mailbox.
 - It does not request OAuth, IMAP, SMTP, Gmail, Outlook, or university email credentials.
 - It does not store personal inbox content.
+- Browser responses use `Cache-Control: no-store` to reduce local caching of pasted-email content.
 - It does not automatically send emails.
 - Reply drafts must be reviewed, edited, copied, and used manually outside the prototype.
 - Event recommendations come only from a bundled local sample catalogue.
@@ -96,17 +92,17 @@ Workflow file:
 
 ```text
 .
-鈹溾攢鈹€ app.py
-鈹溾攢鈹€ data/
-鈹溾攢鈹€ services/
-鈹溾攢鈹€ static/
-鈹溾攢鈹€ templates/
-鈹溾攢鈹€ tests/
-鈹溾攢鈹€ Dockerfile
-鈹溾攢鈹€ .dockerignore
-鈹溾攢鈹€ pytest.ini
-鈹溾攢鈹€ requirements.txt
-鈹斺攢鈹€ README.md
+|-- app.py
+|-- data/
+|-- services/
+|-- static/
+|-- templates/
+|-- tests/
+|-- Dockerfile
+|-- .dockerignore
+|-- pytest.ini
+|-- requirements.txt
+`-- README.md
 ```
 
 ## Development Methodology
@@ -125,3 +121,14 @@ Generation is not treated as validation. Testing, traceability, version
 control, CI/CD, and deployment checks are used to make AI-generated artefacts
 reliable.
 
+## Verified Cloud Deployment
+
+This project has been deployed as a Flask web application on Hugging Face Spaces.
+
+- Repository: https://github.com/AlonsuoM/dts114tc-student-email-assistant
+- Deployed application: https://alonsuomiao-dts114tc-student-email-assistant.hf.space
+- Health endpoint: https://alonsuomiao-dts114tc-student-email-assistant.hf.space/api/health
+- CI/CD: GitHub Actions runs the pytest suite before deployment.
+- Deployment strategy: CI-gated deployment from GitHub `main` to Hugging Face Spaces.
+- Safety boundary: the prototype uses anonymised or simulated email text, does not log in to a real mailbox, and does not automatically send emails.
+- Human review: generated reply text is draft-only and must be reviewed by the student before external use.
